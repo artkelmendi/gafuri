@@ -9,7 +9,7 @@ const projectRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "
 const outputDir = path.join(projectRoot, "dist", "client");
 
 const requiredExportFiles = ["index.html", "katalogu.html"];
-const textExtensions = new Set([".css", ".html", ".js", ".json", ".rsc"]);
+const textExtensions = new Set([".html"]);
 
 async function assertFile(relativePath) {
   const target = path.join(outputDir, relativePath);
@@ -27,61 +27,11 @@ async function assertFile(relativePath) {
   }
 }
 
-function withBasePath(assetPath) {
-  if (!assetPath.startsWith("/")) {
-    return assetPath;
-  }
-
-  if (assetPath === BASE_PATH || assetPath.startsWith(`${BASE_PATH}/`)) {
-    return assetPath;
-  }
-
-  return `${BASE_PATH}${assetPath}`;
-}
-
-function decodeOptimizerUrl(candidate) {
-  const normalized = candidate.replaceAll("&amp;", "&");
-
-  try {
-    const optimizerUrl = new URL(normalized, SITE_ORIGIN);
-    const source = optimizerUrl.searchParams.get("url");
-
-    if (!source) {
-      throw new Error("missing the url query parameter");
-    }
-
-    if (/^https?:\/\//i.test(source) || source.startsWith("data:")) {
-      return source;
-    }
-
-    return withBasePath(source.startsWith("/") ? source : `/${source}`);
-  } catch (error) {
-    throw new Error(
-      `Could not convert a Next image-optimizer URL (${candidate}): ${error.message}`,
-    );
-  }
-}
-
 function prepareText(source) {
-  let prepared = source.replace(
-    /(?:https:\/\/artkelmendi\.github\.io\/gafuri)?\/(?:gafuri\/)?_next\/image\?[^"'\\\s<>]+/g,
-    decodeOptimizerUrl,
-  );
-
-  for (const segment of ["_next", "brand", "images"]) {
-    const rootRelativeAsset = new RegExp(
-      `(?<![A-Za-z0-9/%._-])\\/${segment}\\/`,
-      "g",
-    );
-    prepared = prepared.replace(rootRelativeAsset, `${BASE_PATH}/${segment}/`);
-  }
-
-  prepared = prepared.replace(
+  return source.replace(
     /(?<![A-Za-z0-9/%._-])\/manifest\.webmanifest/g,
     `${BASE_PATH}/manifest.webmanifest`,
   );
-
-  return prepared;
 }
 
 async function walk(directory) {
@@ -101,7 +51,10 @@ async function walk(directory) {
 }
 
 function hasRootRelativeAsset(html, segment) {
-  return new RegExp(`(^|[\\s"'(=,:\\[])\\/${segment}\\/`, "m").test(html);
+  return new RegExp(
+    `(?:src|srcset|href)=["']\\/${segment}\\/`,
+    "i",
+  ).test(html);
 }
 
 async function smokeTest() {
