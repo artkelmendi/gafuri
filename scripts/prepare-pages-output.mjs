@@ -28,10 +28,15 @@ async function assertFile(relativePath) {
 }
 
 function prepareText(source) {
-  return source.replace(
-    /(?<![A-Za-z0-9/%._-])\/manifest\.webmanifest/g,
-    `${BASE_PATH}/manifest.webmanifest`,
-  );
+  return source
+    .replace(
+      /(?<![A-Za-z0-9/%._-])\/_next\//g,
+      `${BASE_PATH}/_next/`,
+    )
+    .replace(
+      /(?<![A-Za-z0-9/%._-])\/manifest\.webmanifest/g,
+      `${BASE_PATH}/manifest.webmanifest`,
+    );
 }
 
 async function walk(directory) {
