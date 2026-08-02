@@ -1,0 +1,112 @@
+{
+  "source": "gafuri-logo-original.png",
+  "sourceSha256": "aa22a85b37d1eb2e1475a5cb9e9c668af2a3c0d13fa47af0cf5ef4420472912c",
+  "sourceDimensions": [
+    1491,
+    1490
+  ],
+  "confirmedIdentityText": [
+    "GAFURI",
+    "AUTO DEKOR",
+    "since 1991"
+  ],
+  "cleanPngCropSourcePixels": [
+    149,
+    259,
+    1344,
+    1100
+  ],
+  "cleanPngDimensions": [
+    2390,
+    1682
+  ],
+  "crestPngDimensions": [
+    982,
+    1158
+  ],
+  "vectorViewBoxes": {
+    "fullLogo": [
+      0,
+      0,
+      1169,
+      816
+    ],
+    "crest": [
+      0,
+      0,
+      467,
+      555
+    ],
+    "wordmark": [
+      0,
+      0,
+      1169,
+      128
+    ],
+    "horse": [
+      0,
+      0,
+      207,
+      293
+    ]
+  },
+  "traceValidation": {
+    "compactWordmark": {
+      "contours": 8,
+      "vertices": 151
+    },
+    "subtitle": {
+      "contours": 16,
+      "vertices": 206
+    },
+    "horse": {
+      "contours": 27,
+      "vertices": 728
+    },
+    "baseline": {
+      "contours": 1,
+      "vertices": 141
+    },
+    "sinceBanner": {
+      "contours": 11,
+      "vertices": 442
+    },
+    "largeWordmark": {
+      "contours": 8,
+      "vertices": 234
+    }
+  },
+  "method": "black-matte normalization plus thresholded, component-filtered, simplified contours; frame and diagonal stripes rebuilt as SVG primitives",
+  "rightsNote": "The horse/crest is preserved only because it is present in the supplied business mark. Owner rights confirmation is required before publication. No third-party automotive trademarks were added.",
+  "visualValidation": {
+    "fullLogoThresholdIoU": 0.980266,
+    "fullLogoSourceCoverage": 0.98185,
+    "fullLogoVectorPrecision": 0.998356,
+    "crestThresholdIoU": 0.967336,
+    "wordmarkThresholdIoU": 0.998149,
+    "testedRenderSizes": {
+      "crestLarge": [
+        467,
+        555
+      ],
+      "crestSmall": [
+        94,
+        112
+      ],
+      "wordmark": [
+        1169,
+        128
+      ],
+      "fullLogo": [
+        1169,
+        816
+      ]
+    }
+  },
+  "integrity": {
+    "svgXmlParsed": true,
+    "svgExternalImages": false,
+    "svgTextDependencies": false,
+    "originalByteCopyVerified": true
+  }
+}
