@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import { ExternalLink } from "lucide-react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useLayoutEffect, useRef } from "react";
@@ -32,7 +31,6 @@ export function Heritage() {
           <p className="eyebrow"><span>08</span> Trashëgimia</p>
           <h2 id="heritage-title">Një traditë që<br />nis më <em>1991.</em></h2>
           <p>Shenja “since 1991” është pjesë e identitetit të furnizuar nga GAFURI dhe përputhet me një profil editorial për historinë e biznesit. Kjo përvojë lexohet sot te fokusi në transformim dhe detaj.</p>
-          <a className="text-link" href="https://telegrafi.com/libraria-dukagjini-18-dhjetor-promovon-librin-suksesi-ne-shitje/" target="_blank" rel="noreferrer">Burimi editorial <ExternalLink aria-hidden="true" /></a>
         </div>
         <div className="heritage-year" aria-hidden="true"><span>19</span><span>91</span></div>
       </div>

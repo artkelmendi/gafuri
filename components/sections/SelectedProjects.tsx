@@ -6,7 +6,7 @@ export function SelectedProjects({ projects }: { projects: ProjectView[] }) {
     <section className="selected-projects section" id="projektet" aria-labelledby="projects-title">
       <div className="shell">
         <div className="section-heading">
-          <div><p className="eyebrow"><span>06</span> Transformime të zgjedhura</p><h2 id="projects-title">Projekte reale.<br /><em>Pa pretendime boshe.</em></h2></div>
+          <div><p className="eyebrow"><span>06</span> Transformime të zgjedhura</p><h2 id="projects-title">Projekte reale.<br /><em>Transformime të dokumentuara.</em></h2></div>
           <p>Çdo rast lidhet drejtpërdrejt me postimin e vet në profilin zyrtar.</p>
         </div>
         <div className="projects-grid">

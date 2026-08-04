@@ -9,7 +9,7 @@ const services = [
   { code: "03", title: "Diffuser & front lip", copy: "Elemente të pjesës së pasme dhe të përparme.", image: "/images/projects/sq7-diffuser-lip.webp", alt: "Diffuser dhe front lip për Audi SQ7", imagePosition: "50% 60%" },
   { code: "04", title: "Timona & carbon", copy: "Detaje interieri me karakter të prerë vizual.", image: "/images/projects/gclass-carbon-wheel.webp", alt: "Timon carbon për G-Class 2025", imagePosition: "50% 58%" },
   { code: "05", title: "Ndriçim", copy: "Zgjidhje ndriçimi të publikuara sipas modelit.", image: "/images/projects/golf8-iq-light.webp", alt: "Drita I.Q. Light Matrix për Golf 8", imagePosition: "50% 63%" },
-  { code: "06", title: "Montim në punishte", copy: "Komponentët bashkohen me automjetin si një transformim i plotë.", image: "/images/projects/eclass-before-desktop.avif", alt: "Mercedes-Benz E-Class dhe komponenti i përparmë para montimit në GAFURI", imagePosition: "50% 60%" },
+  { code: "06", title: "Instalim profesional", copy: "Komponentët bashkohen me automjetin si një transformim i plotë.", image: "/images/projects/eclass-before-desktop.avif", alt: "Mercedes-Benz E-Class dhe komponenti i përparmë para instalimit në GAFURI", imagePosition: "50% 60%" },
 ] as const;
 
 export function Services() {
