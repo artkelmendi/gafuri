@@ -17,7 +17,7 @@ export function Services() {
     <section className="services section" id="sherbimet" aria-labelledby="services-title">
       <div className="shell">
         <div className="section-heading">
-          <div><p className="eyebrow">Fushat e punës</p><h2 id="services-title">Detaji nuk është<br /><em>dekor.</em></h2></div>
+          <div><h2 id="services-title">Detaji nuk është<br /><em>dekor.</em></h2></div>
           <p>Është pjesë e një sistemi vizual që nis me modelin e veturës dhe përfundon me montimin.</p>
         </div>
         <div className="services-grid">

@@ -6,7 +6,7 @@ export function BeforeAfterSection() {
     <section className="before-after section" aria-labelledby="before-after-title">
       <div className="shell">
         <div className="section-heading compact-heading">
-          <Reveal><div><p className="eyebrow">I njëjti projekt</p><h2 id="before-after-title">Nga komponentët<br />te <em>forma finale.</em></h2></div></Reveal>
+          <Reveal><div><h2 id="before-after-title">Nga komponentët<br />te <em>forma finale.</em></h2></div></Reveal>
           <Reveal delay={100}><p>Krahaso të njëjtin E‑Class para dhe pas konvertimit.</p></Reveal>
         </div>
         <Reveal delay={130}><BeforeAfterSlider /></Reveal>

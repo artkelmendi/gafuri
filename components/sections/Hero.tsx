@@ -78,7 +78,6 @@ export function Hero() {
           <Image className="hero-brand-crest" src={sitePath("/brand/gafuri-crest.svg")} alt="GAFURI Auto Dekor, since 1991" width="467" height="555" decoding="async" />
           <Image className="hero-brand-full" src={sitePath("/brand/gafuri-logo-light.svg")} alt="GAFURI Auto Dekor, since 1991" width="1169" height="816" decoding="async" />
         </div>
-        <p className="eyebrow">Transformim automobilistik</p>
         <h1 id="hero-title">Ktheje në<br /><em>diçka tjetër.</em></h1>
         <p className="hero-lede">Konvertime, pjesë dhe detaje që ndryshojnë pamjen e veturës.</p>
         <div className="hero-actions">

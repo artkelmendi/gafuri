@@ -15,7 +15,6 @@ export function TransformationShowcase({ projects }: { projects: ProjectView[] }
       <div className="shell">
         <div className="transformation-heading">
           <div>
-            <p className="eyebrow">Transformime reale</p>
             <h2 id="transformation-title">Forma ndryshon.<br /><em>Karakteri mbetet.</em></h2>
           </div>
           <p>Tre projekte të dokumentuara nga GAFURI — nga baza te pamja finale.</p>

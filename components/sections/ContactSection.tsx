@@ -33,7 +33,6 @@ export function ContactSection({ contact }: { contact: ContactView }) {
   return (
     <section className="contact section" id="kontakti" aria-labelledby="contact-title">
       <div className="shell contact-shell">
-        <p className="eyebrow">Kontakti</p>
         <h2 id="contact-title">Gati për<br /><em>transformim?</em></h2>
         <div className="contact-primary">
           <a href={contact.phoneHref}><Phone aria-hidden="true" /><span><small>Telefono</small>{contact.phoneDisplay}</span><ArrowUpRight aria-hidden="true" /></a>

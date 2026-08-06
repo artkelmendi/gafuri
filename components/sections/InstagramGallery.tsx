@@ -9,7 +9,7 @@ export function InstagramGallery({ projects }: { projects: ProjectView[] }) {
     <section className="instagram-section section" aria-labelledby="instagram-title">
       <div className="shell">
         <div className="section-heading compact-heading">
-          <div><p className="eyebrow">Nga profili zyrtar</p><h2 id="instagram-title">Punishtja.<br /><em>Projektet. Detajet.</em></h2></div>
+          <div><h2 id="instagram-title">Punishtja.<br /><em>Projektet. Detajet.</em></h2></div>
           <a className="button button-ghost" href="https://www.instagram.com/autodekorgafuri/" target="_blank" rel="noreferrer">Shiko më shumë në Instagram <ArrowUpRight aria-hidden="true" /></a>
         </div>
         <div className="instagram-grid">
