@@ -1006,22 +1006,53 @@
   }
 
   .productGrid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .productMedia {
-    aspect-ratio: 1.18 / 1;
+    aspect-ratio: 1 / 1.02;
   }
 
   .productBody {
-    min-height: 21.5rem;
-    padding: 1.2rem;
+    min-height: 18rem;
+    padding: 0.85rem;
   }
 
   .productBody h2 {
     min-height: auto;
     margin-bottom: 0.6rem;
-    font-size: 1.6rem;
+    font-size: clamp(1rem, 4.6vw, 1.35rem);
+  }
+
+  .productMeta {
+    gap: 0.35rem;
+    font-size: 0.58rem;
+  }
+
+  .productBody dl {
+    margin-top: 0.65rem;
+  }
+
+  .productBody dl > div {
+    grid-template-columns: 2.8rem minmax(0, 1fr);
+    gap: 0.35rem;
+    font-size: 0.62rem;
+  }
+
+  .productBody dd {
+    font-size: 0.62rem;
+  }
+
+  .productActions {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  .productActions a,
+  .productActions button {
+    min-height: 2.7rem;
+    padding-inline: 0.45rem;
+    font-size: 0.55rem;
   }
 
   .productActions {

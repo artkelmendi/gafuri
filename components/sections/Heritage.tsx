@@ -28,7 +28,7 @@ export function Heritage() {
       <div className="shell heritage-grid">
         <div className="heritage-crest"><Image src={sitePath("/brand/gafuri-crest.svg")} alt="Stema GAFURI Auto Dekor — since 1991" width={467} height={555} /></div>
         <div className="heritage-copy">
-          <p className="eyebrow"><span>08</span> Trashëgimia</p>
+          <p className="eyebrow">Trashëgimia</p>
           <h2 id="heritage-title">Një traditë që<br />nis më <em>1991.</em></h2>
           <p>Shenja “since 1991” është pjesë e identitetit të furnizuar nga GAFURI dhe përputhet me një profil editorial për historinë e biznesit. Kjo përvojë lexohet sot te fokusi në transformim dhe detaj.</p>
         </div>

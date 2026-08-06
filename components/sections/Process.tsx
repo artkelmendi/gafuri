@@ -14,7 +14,7 @@ export function Process() {
     <section className="process section" aria-labelledby="process-title">
       <div className="shell">
         <div className="section-heading compact-heading">
-          <div><p className="eyebrow"><span>07</span> Rruga deri te rezultati</p><h2 id="process-title">Pesë hapa.<br /><em>Një transformim.</em></h2></div>
+          <div><p className="eyebrow">Rruga deri te rezultati</p><h2 id="process-title">Pesë hapa.<br /><em>Një transformim.</em></h2></div>
         </div>
         <ol className="process-list">
           {steps.map(([number, title, copy], index) => (

@@ -55,7 +55,7 @@ export function ProductShowcase({ products }: { products: ProductView[] }) {
     <section className="products-section section" id="produktet" aria-labelledby="products-title">
       <div className="shell">
         <div className="section-heading product-heading">
-          <div><p className="eyebrow"><span>05</span> Katalog produktesh</p><h2 id="products-title">Pjesë që ndryshojnë<br /><em>qëndrimin.</em></h2></div>
+          <div><p className="eyebrow">Katalog produktesh</p><h2 id="products-title">Pjesë që ndryshojnë<br /><em>qëndrimin.</em></h2></div>
           <p>Çdo produkt këtu vjen nga një postim zyrtar GAFURI. Kur çmimi nuk është publikuar, nuk e hamendësojmë.</p>
         </div>
         <div className="product-filters" role="group" aria-label="Filtro produktet sipas kategorisë">
